@@ -1,0 +1,46 @@
+@layer components {
+  .ac-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.9rem;
+    border-radius: var(--radius);
+    font-weight: 700;
+    transition: 0.15s;
+  }
+  .ac-btn--sm {
+    min-height: var(--btn-h-sm);
+    font-size: var(--fs-sm);
+  }
+  .ac-btn--md {
+    min-height: var(--btn-h-md);
+    font-size: var(--fs-base);
+  }
+  .ac-btn--lg {
+    min-height: var(--btn-h-lg);
+    font-size: var(--fs-base);
+  }
+
+  .ac-btn--solid {
+    background: var(--color-brand);
+    color: #fff;
+    border: 1px solid var(--color-border);
+  }
+  .ac-btn--outline {
+    background: transparent;
+    color: var(--color-fg);
+    border: 1px solid var(--color-border);
+  }
+  .ac-btn--ghost {
+    background: transparent;
+    color: var(--color-fg);
+    border: 1px solid var(--color-border);
+
+  }
+
+  .ac-btn[disabled] {
+    opacity: 0.6;
+    pointer-events: none;
+  }
+}

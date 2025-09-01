@@ -1,0 +1,36 @@
+@layer components {
+  /* Base */
+  .ac-flex { display: flex; gap: var(--gap, 1rem); min-width: 0; }
+  .ac-flex--inline { display: inline-flex; }
+  .ac-w-full { width: 100%; }
+  .ac-row { flex-direction: row; }
+  .ac-col { flex-direction: column; }
+  .ac-wrap { flex-wrap: wrap; }
+
+  /* Gap tokens (override --gap) */
+  .ac-gap-0  { --gap: 0 }
+  .ac-gap-xs { --gap: 0.25rem }
+  .ac-gap-sm { --gap: 0.5rem }
+  .ac-gap-md { --gap: 0.75rem }
+  .ac-gap-lg { --gap: 1rem }
+  .ac-gap-xl { --gap: 1.5rem }
+
+  /* Alignment */
+  .ac-justify-start   { justify-content: flex-start }
+  .ac-justify-center  { justify-content: center }
+  .ac-justify-end     { justify-content: flex-end }
+  .ac-justify-between { justify-content: space-between }
+  .ac-justify-around  { justify-content: space-around }
+  .ac-justify-evenly  { justify-content: space-evenly }
+
+  .ac-items-start    { align-items: flex-start }
+  .ac-items-center   { align-items: center }
+  .ac-items-end      { align-items: flex-end }
+  .ac-items-stretch  { align-items: stretch }
+  .ac-items-baseline { align-items: baseline }
+
+  /* Optional padding for “section-like” use */
+  .ac-pad-sm { padding: 0.75rem }
+  .ac-pad-md { padding: 1rem }
+  .ac-pad-lg { padding: 1.5rem }
+}

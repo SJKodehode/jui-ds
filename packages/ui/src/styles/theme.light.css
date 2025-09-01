@@ -1,0 +1,10 @@
+@layer tokens {
+  :root {
+    /* light primitives */
+    --bg: 255 255 255;
+    --fg: 17 24 39;
+    --muted: 243 244 246;
+    --border: 229 231 235;
+  }
+  :root { color-scheme: light; }
+}

@@ -1,0 +1,13 @@
+@layer tokens {
+  /* activate by toggling data-theme="dark" on <html> or <body> */
+  [data-theme="dark"] {
+    --bg: 17 24 39;
+    --fg: 243 244 246;
+    --muted: 31 41 55;
+    --border: 55 65 81;
+
+    /* optional: tune brand for dark if needed
+       --brand-500: 0 122 255;  */
+    color-scheme: dark;
+  }
+}

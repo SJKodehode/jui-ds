@@ -1,0 +1,48 @@
+@layer components {
+  .ac-card {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+    overflow: hidden;
+  }
+
+  /* Sizes control padding rhythm */
+  .ac-card--sm .ac-card__body {
+    padding: 0.75rem;
+  }
+  .ac-card--md .ac-card__body {
+    padding: 1rem;
+  }
+  .ac-card--lg .ac-card__body {
+    padding: 1.25rem;
+  }
+
+  /* Variants tweak surface */
+  .ac-card--secondary {
+    background: var(--color-muted);
+  }
+  .ac-card--tertiary {
+    border-style: dashed;
+  }
+
+  /* Sections */
+  .ac-card__heading {
+    font-weight: 700;
+    line-height: 1;
+    padding: 0rem 1rem;
+    margin-bottom: 8px;
+  }
+  .ac-card--lg .ac-card__heading {
+    padding: 0rem 1.25rem;
+  }
+  .ac-card__footer {
+    padding: 0.75rem 1rem;
+    border-top: 1px solid var(--color-border);
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: flex-end;
+  }
+}

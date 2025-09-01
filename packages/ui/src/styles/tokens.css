@@ -1,0 +1,24 @@
+@layer tokens {
+  :root {
+    /* brand scale (doesn’t change often between themes) */
+    --brand-50: 223 237 253;
+    --brand-500: 0 111 238;
+
+    /* typography, radii, sizes */
+    --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans";
+    --radius: 8px;
+
+    --btn-h-sm: 2.25rem; --btn-h-md: 2.5rem; --btn-h-lg: 2.75rem;
+    --fs-sm: .875rem; --fs-base: 1rem;
+  }
+
+  /* semantic mapping — used by components */
+  :root {
+    --color-bg: rgb(var(--bg));
+    --color-fg: rgb(var(--fg));
+    --color-muted: rgb(var(--muted));
+    --color-border: rgb(var(--border));
+    --color-brand: rgb(var(--brand-500));
+    --shadow-md: 0 6px 20px rgba(0,0,0,.08);
+  }
+}

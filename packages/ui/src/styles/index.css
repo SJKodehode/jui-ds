@@ -1,0 +1,21 @@
+/* 
+  This is the single entry point for your design system styles.
+  Users only need to import THIS file: `import "@you/ui/styles.css"`.
+*/
+
+/* 1. Cascade layers define order: tokens → base → components */
+@layer tokens, base, components;
+
+/* 2. Global tokens and theme variables */
+@import "./tokens.css";
+@import "./theme.light.css";  /* default theme values */
+@import "./theme.dark.css";   /* dark mode overrides */
+
+/* 3. Base styles: resets, typography, container utilities */
+@import "./base.css";
+
+/* 4. Component-level styles (imported per component) */
+@import "../components/Button/button.css";
+@import "../components/Card/card.css";
+@import "../components/Flex/flex.css";
+/* Add more components as you build them */
