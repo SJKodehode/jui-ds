@@ -1,0 +1,19 @@
+# deps / builds
+node_modules/
+.pnpm-store/
+dist/
+.storybook-static/
+.next/
+out/
+coverage/
+*.log
+
+# workspace specifics
+packages/*/dist/
+packages/*/node_modules/
+apps/*/.next/
+apps/*/node_modules/
+
+# misc
+*.tgz
+.DS_Store
