@@ -1,0 +1,90 @@
+@layer components {
+  /* Base grid */
+  .ac-grid { display: grid; gap: var(--gap, 0.75rem); min-width: 0; }
+  .ac-w-full { width: 100%; }
+
+  /* Gap tokens */
+  .ac-gap-0  { --gap: 0 }
+  .ac-gap-xs { --gap: 0.25rem }
+  .ac-gap-sm { --gap: 0.5rem }
+  .ac-gap-md { --gap: 0.75rem }
+  .ac-gap-lg { --gap: 1rem }
+  .ac-gap-xl { --gap: 1.5rem }
+
+  .ac-row-gap-0  { row-gap: 0 }
+  .ac-row-gap-xs { row-gap: 0.25rem }
+  .ac-row-gap-sm { row-gap: 0.5rem }
+  .ac-row-gap-md { row-gap: 0.75rem }
+  .ac-row-gap-lg { row-gap: 1rem }
+  .ac-row-gap-xl { row-gap: 1.5rem }
+
+  .ac-col-gap-0  { column-gap: 0 }
+  .ac-col-gap-xs { column-gap: 0.25rem }
+  .ac-col-gap-sm { column-gap: 0.5rem }
+  .ac-col-gap-md { column-gap: 0.75rem }
+  .ac-col-gap-lg { column-gap: 1rem }
+  .ac-col-gap-xl { column-gap: 1.5rem }
+
+  /* Alignment */
+  .ac-items-start   { align-items: start }
+  .ac-items-center  { align-items: center }
+  .ac-items-end     { align-items: end }
+  .ac-items-stretch { align-items: stretch }
+
+  .ac-justify-start   { justify-items: start }
+  .ac-justify-center  { justify-items: center }
+  .ac-justify-end     { justify-items: end }
+  .ac-justify-stretch { justify-items: stretch }
+
+  .ac-place-start   { place-items: start }
+  .ac-place-center  { place-items: center }
+  .ac-place-end     { place-items: end }
+  .ac-place-stretch { place-items: stretch }
+
+  /* Explicit column counts (mobile/base) */
+  .ac-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)) }
+  .ac-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .ac-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+  .ac-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+  .ac-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)) }
+  .ac-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)) }
+  .ac-cols-8 { grid-template-columns: repeat(8, minmax(0, 1fr)) }
+  .ac-cols-12{ grid-template-columns: repeat(12,minmax(0, 1fr)) }
+
+  /* Responsive modifiers (simple, tweak breakpoints if you like) */
+  @media (min-width: 640px) {
+    .ac-sm\:cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)) }
+    .ac-sm\:cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+    .ac-sm\:cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+    .ac-sm\:cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+    .ac-sm\:cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)) }
+  }
+  @media (min-width: 768px) {
+    .ac-md\:cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+    .ac-md\:cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+    .ac-md\:cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+    .ac-md\:cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)) }
+    .ac-md\:cols-8 { grid-template-columns: repeat(8, minmax(0, 1fr)) }
+  }
+  @media (min-width: 1024px) {
+    .ac-lg\:cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+    .ac-lg\:cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+    .ac-lg\:cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)) }
+    .ac-lg\:cols-8 { grid-template-columns: repeat(8, minmax(0, 1fr)) }
+    .ac-lg\:cols-12{ grid-template-columns: repeat(12,minmax(0, 1fr)) }
+  }
+  @media (min-width: 1280px) {
+    .ac-xl\:cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+    .ac-xl\:cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)) }
+    .ac-xl\:cols-8 { grid-template-columns: repeat(8, minmax(0, 1fr)) }
+    .ac-xl\:cols-12{ grid-template-columns: repeat(12,minmax(0, 1fr)) }
+  }
+
+  /* Auto-fit mode using minCol */
+  .ac-grid--auto {
+    grid-template-columns: repeat(auto-fit, minmax(var(--min-col, 16rem), 1fr));
+    gap: var(--gap, 0.75rem);
+    row-gap: var(--row-gap, var(--gap, 0.75rem));
+    column-gap: var(--col-gap, var(--gap, 0.75rem));
+  }
+}

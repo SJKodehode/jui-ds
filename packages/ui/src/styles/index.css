@@ -18,4 +18,6 @@
 @import "../components/Button/button.css";
 @import "../components/Card/card.css";
 @import "../components/Flex/flex.css";
+@import "../components/Grid/grid.css";
+
 /* Add more components as you build them */

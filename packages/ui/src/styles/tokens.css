@@ -1,8 +1,107 @@
 @layer tokens {
   :root {
     /* brand scale (doesn’t change often between themes) */
-    --brand-50: 223 237 253;
-    --brand-500: 0 111 238;
+  --color-default-50: #fafafa;
+  --color-default-100: #f2f2f3;
+  --color-default-200: #ebebec;
+  --color-default-300: #e3e3e6;
+  --color-default-400: #dcdcdf;
+  --color-default-500: #d4d4d8;
+  --color-default-600: #afafb2;
+  --color-default-700: #8a8a8c;
+  --color-default-800: #656567;
+  --color-default-900: #404041;
+  --color-default-foreground: #000;
+  --color-default: #d4d4d8;
+
+  /* ====== Primary ====== */
+  --color-primary-50: #dfedfd;
+  --color-primary-100: #b3d4fa;
+  --color-primary-200: #86bbf7;
+  --color-primary-300: #59a1f4;
+  --color-primary-400: #2d88f1;
+  --color-primary-500: #006fee;
+  --color-primary-600: #005cc4;
+  --color-primary-700: #00489b;
+  --color-primary-800: #003571;
+  --color-primary-900: #002147;
+  --color-primary-foreground: #fff;
+  --color-primary: #006fee;
+
+  /* ====== Secondary ====== */
+  --color-secondary-50: #eee4f8;
+  --color-secondary-100: #d7bfef;
+  --color-secondary-200: #bf99e5;
+  --color-secondary-300: #a773db;
+  --color-secondary-400: #904ed2;
+  --color-secondary-500: #7828c8;
+  --color-secondary-600: #6321a5;
+  --color-secondary-700: #4e1a82;
+  --color-secondary-800: #39135f;
+  --color-secondary-900: #240c3c;
+  --color-secondary-foreground: #fff;
+  --color-secondary: #7828c8;
+
+  /* ====== Success ====== */
+  --color-success-50: #e2f8ec;
+  --color-success-100: #b9efd1;
+  --color-success-200: #91e5b5;
+  --color-success-300: #68dc9a;
+  --color-success-400: #40d27f;
+  --color-success-500: #17c964;
+  --color-success-600: #13a653;
+  --color-success-700: #0f8341;
+  --color-success-800: #0b5f30;
+  --color-success-900: #073c1e;
+  --color-success-foreground: #000;
+  --color-success: #17c964;
+
+  /* ====== Warning ====== */
+  --color-warning-50: #fef4e4;
+  --color-warning-100: #fce4bd;
+  --color-warning-200: #fad497;
+  --color-warning-300: #f9c571;
+  --color-warning-400: #f7b54a;
+  --color-warning-500: #f5a524;
+  --color-warning-600: #ca881e;
+  --color-warning-700: #9f6b17;
+  --color-warning-800: #744e11;
+  --color-warning-900: #4a320b;
+  --color-warning-foreground: #000;
+  --color-warning: #f5a524;
+
+  /* ====== Danger ====== */
+  --color-danger-50: #fee1eb;
+  --color-danger-100: #fbb8cf;
+  --color-danger-200: #f98eb3;
+  --color-danger-300: #f76598;
+  --color-danger-400: #f53b7c;
+  --color-danger-500: #f31260;
+  --color-danger-600: #c80f4f;
+  --color-danger-700: #9e0c3e;
+  --color-danger-800: #73092e;
+  --color-danger-900: #49051d;
+  --color-danger-foreground: #000;
+  --color-danger: #f31260;
+
+  /* ====== Layout & Base ====== */
+  --color-background: #ffffff;
+  --color-foreground: #000000;
+  --color-content1: #ffffff;
+  --color-content1-foreground: #000;
+  --color-content2: #f4f4f5;
+  --color-content2-foreground: #000;
+  --color-content3: #e4e4e7;
+  --color-content3-foreground: #000;
+  --color-content4: #d4d4d8;
+  --color-content4-foreground: #000;
+
+  /* Focus & Overlay */
+  --color-focus: #006fee;
+  --color-overlay: #000000;
+
+  /* Layout tokens */
+  --layout-disabled-opacity: 0.5;
 
     /* typography, radii, sizes */
     --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans";
@@ -10,15 +109,33 @@
 
     --btn-h-sm: 2.25rem; --btn-h-md: 2.5rem; --btn-h-lg: 2.75rem;
     --fs-sm: .875rem; --fs-base: 1rem;
-  }
+  } 
+  
+  [data-theme="dark"] {
+  --color-default-50: #0d0d0e;
+  --color-default-100: #19191c;
+  --color-default-200: #26262a;
+  --color-default-300: #323238;
+  --color-default-400: #3f3f46;
+  --color-default-500: #65656b;
+  --color-default-600: #8c8c90;
+  --color-default-700: #b2b2b5;
+  --color-default-800: #d9d9da;
+  --color-default-900: #ffffff;
+  --color-default-foreground: #fff;
+  --color-default: #3f3f46;
+
+  /* Same structure for primary, secondary, success, warning, danger, content1-4, etc… */
+  /* Use the "dark" values from your JSON exactly like above */
+}
 
   /* semantic mapping — used by components */
   :root {
-    --color-bg: rgb(var(--bg));
-    --color-fg: rgb(var(--fg));
-    --color-muted: rgb(var(--muted));
-    --color-border: rgb(var(--border));
-    --color-brand: rgb(var(--brand-500));
+    --color-bg: var(--color-background);
+    --color-fg: var(--color-foreground);
+    --color-muted: var(--color-content2);
+    --color-border: var(--color-default-500);
+    --color-brand: var(--color-primary-500);
     --shadow-md: 0 6px 20px rgba(0,0,0,.08);
   }
 }
