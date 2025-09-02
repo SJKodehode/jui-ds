@@ -2,18 +2,18 @@
 node_modules/
 .pnpm-store/
 dist/
-.storybook-static/
 .next/
 out/
 coverage/
-*.log
+storybook-static/
 
-# workspace specifics
-packages/*/dist/
+# workspace
 packages/*/node_modules/
-apps/*/.next/
+packages/*/dist/
 apps/*/node_modules/
+apps/*/.next/
 
 # misc
+*.log
 *.tgz
 .DS_Store
